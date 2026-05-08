@@ -1,0 +1,18 @@
+{
+    "bottleneck_size": 4,
+    "inception_filters": 8,
+    "num_blocks": 2,
+    "drop_spatial": 0.1,
+    "drop_mlp": 0.2,
+    "mlp_units": 16,
+    "learning_rate": 0.005,
+    "stem_kernel": 7,
+    "focal_gamma": 1.0,
+    "mode": "PatientIndependent",
+    "channels": 8,
+    "total_parameters": 3521,
+    "trainable_parameters": 3521,
+    "non_trainable_parameters": 0,
+    "total_search_time_s": 22703.02,
+    "total_search_time_min": 378.38
+}

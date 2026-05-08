@@ -1,0 +1,16 @@
+{
+    "num_filters": 32,
+    "receptive_field": "half_epoch",
+    "tcn_dropout": 0.2,
+    "drop_mlp": 0.5,
+    "mlp_units": 96,
+    "learning_rate": 0.0005,
+    "focal_gamma": 1.0,
+    "mode": "PatientSpecific",
+    "channels": 8,
+    "total_parameters": 25826,
+    "trainable_parameters": 25826,
+    "non_trainable_parameters": 0,
+    "total_search_time_s": 14022.36,
+    "total_search_time_min": 233.71
+}
